@@ -2,6 +2,10 @@
 
 A full-stack MERN application that analyzes resumes against job descriptions to generate an ATS (Applicant Tracking System) compatibility score.
 
+## Live demo
+
+https://resume-ats-checker-tw5s.vercel.app/
+
 ## Features
 
 - **Resume Upload**: Upload resumes in PDF or DOCX format
